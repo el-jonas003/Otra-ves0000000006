@@ -12,7 +12,7 @@ jobs:
           distribution: temurin
           java-version: 17
       - run: |
-          unzip -q FluxPlayer.zip
+          unzip -q FluxPlayer (2).zip
           cd FluxPlayer
           chmod +x gradlew
           ./gradlew assembleDebug --no-daemon
